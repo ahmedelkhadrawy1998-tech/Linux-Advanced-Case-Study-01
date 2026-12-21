@@ -1,0 +1,779 @@
+Script started on 2026-12-21 20:37:36+02:00 [TERM="xterm" TTY="/dev/pts/2" COLUMNS="117" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ dpkg -s atd 
+[?2004l[1mdpkg-query:[0m package 'atd' is not installed and no information is available
+Use dpkg --info (= dpkg-deb --info) to examine archive files.
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ dpkg -s atd [C[1P[1@S
+[?2004llibreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/de/lc_numberformatdecdecimals.svg
+libreoffice-common: /usr/lib/libreoffice/share/config/soffice.cfg/cui/ui/searchformatdialog.ui
+at: /usr/sbin/atd
+linux-modules-extra-6.8.0-149-generic: /lib/modules/6.8.0-149-generic/kernel/drivers/dma/ioat/ioatdma.ko
+linux-modules-extra-6.8.0-138-generic: /lib/modules/6.8.0-138-generic/kernel/drivers/dma/ioat/ioatdma.ko
+at: /lib/systemd/system/atd.service
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/de/numberformatdecdecimals.svg
+libgs9-common: /usr/share/ghostscript/9.55.0/Resource/Init/gs_statd.ps
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/de/sc_numberformatdecdecimals.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/iconsetformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/sc_numberformatdecimal.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/tablenumberformatdialog.svg
+libreoffice-writer: /usr/lib/libreoffice/share/config/soffice.cfg/modules/swriter/ui/querydefaultcompatdialog.ui
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/sc_numberformatdecdecimals.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/lc_numberformatdate.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/sc_colorscaleformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/lc_conddateformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/sc_tablenumberformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/lc_databarformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/numberformatdecimal.svg
+at: /usr/share/man/man8/atd.8.gz
+nfs-common: /usr/sbin/start-statd
+nfs-common: /lib/systemd/system/rpc-statd-notify.service
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/de/lc_numberformatdecimal.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/lc_numberformatdecdecimals.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/sc_conddateformatdialog.svg
+selinux-policy-dev: /usr/share/selinux/devel/include/services/vnstatd.if
+nfs-common: /usr/share/man/man8/statd.8.gz
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/sc_iconsetformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/de/sc_numberformatdecimal.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/sc_numberformatdate.svg
+libreoffice-calc: /usr/lib/libreoffice/share/config/soffice.cfg/modules/scalc/ui/conditionalformatdialog.ui
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/lc_conditionalformatdialog.svg
+nfs-common: /usr/share/man/man8/rpc.statd.8.gz
+selinux-policy-default: /usr/share/selinux/default/vnstatd.pp.bz2
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/conditionalformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/sc_conditionalformatdialog.svg
+at: /etc/init.d/atd
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/colorscaleformatdialog.svg
+at: /etc/pam.d/atd
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/lc_tablenumberformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/sc_databarformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/numberformatdate.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/lc_numberformatdecimal.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/databarformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/lc_iconsetformatdialog.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/de/numberformatdecimal.svg
+nfs-common: /sbin/rpc.statd
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/lc_colorscaleformatdialog.svg
+nfs-common: /lib/systemd/system/rpc-statd.service
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/numberformatdecdecimals.svg
+libreoffice-help-common: /usr/share/libreoffice/help/media/icon-themes/cmd/32/conddateformatdialog.svg
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ atd --version 
+[?2004l[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ [H[2J]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ systemctl a[Kstatus st[K[Kar
+[?2004l[?1h=Unit ar.service could not be found.[m
+[K[?1l>[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ systemctl status ar[Kt
+[?2004l[?1h=Unit at.service could not be found.[m
+[K[?1l>[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ systemctl status atd
+[?2004l[?1h=[0;1;32m●[0m atd.service - Deferred execution scheduler[m
+     Loaded: loaded (/lib/systemd/system/atd.service; enabled; vendor preset: enabled)[m
+     Active: [0;1;32mactive (running)[0m since Sat 2026-12-19 22:03:41 EET; 1 day 22h ago[m
+       Docs: man:atd(8)[m
+   Main PID: 680 (atd)[m
+      Tasks: 1 (limit: 7552)[m
+     Memory: 580.0K[m
+        CPU: 19ms[m
+     CGroup: /system.slice/atd.service[m
+             └─680 /usr/sbin/atd -f[m
+[m
+ديس 19 22:03:40 nfs-client systemd[1]: Starting Deferred execution scheduler...[m
+ديس 19 22:03:41 nfs-client systemd[1]: Started Deferred execution scheduler.[m
+[K[?1l>[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ dpkg -s at
+[?2004lPackage: at
+Status: install ok installed
+Priority: standard
+Section: admin
+Installed-Size: 162
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Multi-Arch: foreign
+Version: 3.2.5-1ubuntu1
+Depends: libpam-runtime (>= 1.0.1-11), lsb-base (>= 3.2-14), libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~)
+Suggests: default-mta | mail-transport-agent
+Conffiles:
+ /etc/at.deny 8cb7e7632119dc26115436938efd2522
+ /etc/init.d/atd ce2de503acc3de02f544571e89d4d717
+ /etc/pam.d/atd ccdb71bdfe8764a2feb0f6e4ebbd378d
+Description: Delayed job execution and batch processing
+ At and batch read shell commands from standard input
+ storing them as a job to be scheduled for execution in the
+ future.
+ .
+ Use
+  at    to run the job at a specified time
+  batch to run the job when system load levels permit
+Homepage: http://blog.calhariz.com
+Original-Maintainer: Jose M Calhariz <calhariz@debian.org>
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ s[Kexit 
+[?2004lexit
+
+Script done on 2026-12-21 20:39:11+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-21 20:41:35+02:00 [TERM="xterm" TTY="/dev/pts/2" COLUMNS="117" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ [H[2J]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ at
+at     atd    atobm  atq    atrm   
+]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ at[K[Kman ar[Kt 
+[?2004l[?1049h[22;0;0t[?1h=AT(1)                                         General Commands Manual                                        AT(1)[m
+[m
+[1mNAME[0m[m
+       at, batch, atq, atrm - queue, examine, or delete jobs for later execution[m
+[m
+[1mSYNOPSIS[0m[m
+       [1mat[0m [[1m-V[0m] [[1m-q[0m [4mqueue[24m] [[1m-f[0m [4mfile[24m] [[1m-u[0m [4musername[24m] [[1m-mMlv[0m] [4mtimespec[24m ...[m
+       [1mat[0m [[1m-V[0m] [[1m-q[0m [4mqueue[24m] [[1m-f[0m [4mfile[24m] [[1m-u[0m [4musername[24m] [[1m-mMkv[0m] [[1m-t[0m [4mtime[24m][m
+       [1mat[0m [1m-c[0m [4mjob[24m [...][m
+       [1mat[0m [[1m-V[0m] -l [[1m-o[0m [4mtimeformat[24m] [4m[job[24m [4m...[24m][m
+       [1matq[0m [[1m-V[0m] [[1m-q[0m [4mqueue[24m] [[1m-o[0m [4mtimeformat[24m] [4m[job[24m [4m...[24m][m
+       [1mat[0m [[1m-rd[0m] [4mjob[24m [...][m
+       [1matrm[0m [[1m-V[0m] [4mjob[24m [...][m
+       [1mbatch[0m[m
+       [1mat[0m [1m-b[0m[m
+[m
+[1mDESCRIPTION[0m[m
+       [1mat[0m  and  [1mbatch[0m  read  commands  from standard input or a specified file which are to be executed at a later[m
+       time, using [1m/bin/sh[0m.[m
+[m
+       [1mat[0m      executes commands at a specified time.[m
+[m
+       [1matq[0m     lists the user's pending jobs, unless the user is the superuser; in that case, everybody's jobs are[m
+               listed.   The  format of the output lines (one for each job) is: Job number, date, hour, queue, and[m
+               username.[m
+[m
+       [1matrm[0m    deletes jobs, identified by their job number.[m
+[m
+       [1mbatch[0m   executes commands when system load levels permit; in other words, when the load average drops below[m
+               1.5, or the value specified in the invocation of [1matd[0m.[m
+[7m Manual page at(1) line 1 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KAA[K[K[7m Manual page at(1) line 1 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KAA[K[K[7m Manual page at(1) line 1 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KAA[K[K[7m Manual page at(1) line 1 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KAA[K[K[7m Manual page at(1) line 1 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KAA[K[K[7m Manual page at(1) line 1 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KAA[K[K[7m Manual page at(1) line 1 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page at(1) line 2 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mAt[0m allows fairly complex time specifications, extending the POSIX.2 standard.  It accepts times of the form[m
+[7m Manual page at(1) line 3 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mHH:MM[0m to run a job at a specific time of day.  (If that time is already past, the  next  day  is  assumed.)[m
+[7m Manual page at(1) line 4 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       You may also specify [1mmidnight,[0m [1mnoon,[0m or [1mteatime[0m (4pm) and you can have a time-of-day suffixed with [1mAM[0m or [1mPM[0m[m
+[7m Manual page at(1) line 5 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       for running in the morning or the evening.  You can also say what day the job will be run, by giving a date[m
+[7m Manual page at(1) line 6 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       in  the  form  [1mmonth-name[0m [1mday[0m with an optional [1myear,[0m or giving a date of the form [4mMMDD[24m[[4mCC[24m][4mYY[24m, [4mMM[24m/[4mDD[24m/[[4mCC[24m][4mYY[24m,[m
+[7m Manual page at(1) line 7 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [4mDD[24m.[4mMM[24m.[[4mCC[24m][4mYY[24m or [[4mCC[24m][4mYY[24m-[4mMM[24m-[4mDD[24m.  The specification of a date [4mmust[24m follow the specification  of  the  time  of[m
+[7m Manual page at(1) line 8 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       day.   You  can  also  give  times like [1mnow[0m [1m+[0m [4mcount[24m [4mtime-units,[24m where the time-units can be [1mminutes,[0m [1mhours,[0m[m
+[7m Manual page at(1) line 9 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mdays,[0m or [1mweeks[0m and you can tell [1mat[0m to run the job today by suffixing the time with [1mtoday[0m and to run the job[m
+[7m Manual page at(1) line 10 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       tomorrow by suffixing the time with [1mtomorrow.[0m[m
+[7m Manual page at(1) line 11 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page at(1) line 12 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       For example, to run a job at 4pm three days from now, you would do [1mat[0m [1m4pm[0m [1m+[0m [1m3[0m [1mdays,[0m to run a job at 10:00am[m
+[7m Manual page at(1) line 13 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       on July 31, you would do [1mat[0m [1m10am[0m [1mJul[0m [1m31[0m and to run a job at 1am tomorrow, you would do [1mat[0m [1m1am[0m [1mtomorrow.[0m[m
+[7m Manual page at(1) line 14 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page at(1) line 15 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       If you specify a job to absolutely run at a specific time and date in the past, the job will run as soon as[m
+[7m Manual page at(1) line 16 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       possible.  For example, if it is 8pm and you do a [1mat[0m [1m6pm[0m [1mtoday,[0m it will run more likely at 8:05pm.[m
+[7m Manual page at(1) line 17 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page at(1) line 18 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       The definition of the time specification can be found in [4m/usr/share/doc/at/timespec[24m.[m
+[7m Manual page at(1) line 19 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page at(1) line 20 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       For  both  [1mat[0m and [1mbatch[0m, commands are read from standard input or the file specified with the [1m-f[0m option and[m
+[7m Manual page at(1) line 21 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       executed.  The working directory, the environment (except for the variables [1mBASH_VERSINFO[0m,  [1mDISPLAY[0m,  [1mEUID[0m,[m
+[7m Manual page at(1) line 22 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mGROUPS[0m, [1mSHELLOPTS[0m, [1mTERM[0m, [1mUID[0m, and [1m_[0m) and the umask are retained from the time of invocation.[m
+[7m Manual page at(1) line 23 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page at(1) line 24 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       As  [1mat[0m  is currently implemented as a setuid program, other environment variables (e.g., [1mLD_LIBRARY_PATH[0m or[m
+[7m Manual page at(1) line 25 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mLD_PRELOAD[0m) are also not exported.  This may change in the future.  As a workaround,  set  these  variables[m
+[7m Manual page at(1) line 26 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       explicitly in your job.[m
+[7m Manual page at(1) line 27 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page at(1) line 28 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       An  [1mat[0m  -  or  [1mbatch[0m - command invoked from a [1msu[0m(1) shell will retain the current userid.  The user will be[m
+[7m Manual page at(1) line 29 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       mailed standard error and standard output from his commands, if any.  Mail will be sent using  the  command[m
+[7m Manual page at(1) line 30 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m/usr/sbin/sendmail[0m.   If  [1mat[0m  is executed from a [1msu[0m(1) shell, the owner of the login shell will receive the[m
+[7m Manual page at(1) line 31 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       mail.[m
+[7m Manual page at(1) line 32 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page at(1) line 33 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       The superuser may use these commands in any case.  For other users, permission to use at is  determined  by[m
+[7m Manual page at(1) line 34 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       the files [4m/etc/at.allow[24m and [4m/etc/at.deny[24m.  See [1mat.allow[0m(5) for details.[m
+[7m Manual page at(1) line 35 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page at(1) line 36 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[1mOPTIONS[0m[m
+[7m Manual page at(1) line 37 (press h for help or q to quit)[27m[K[K[?1l>[?1049l[23;0;0t[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ at [K --help 
+[?2004lat: invalid option -- '-'
+Usage: at [-V] [-q x] [-f file] [-u username] [-mMlbv] timespec ...
+       at [-V] [-q x] [-f file] [-u username] [-mMlbv] -t time
+       at -c job ...
+       at [-V] -l [-o timeformat] [job ...]
+       atq [-V] [-q x] [-o timeformat] [job ...]
+       at [ -rd ] job ...
+       atrm [-V] job ...
+       batch
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ at [K[K[Ktouch /tmp/at-test.txt | at +2min 
+[?2004lsyntax error. Last token seen: +
+Garbled time
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ touch /tmp/at-test.txt | at +2min [1P
+[?2004lsyntax error. Last token seen: min
+Garbled time
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ touch /tmp/at-test.txt | at 2min [K[K[K[K
+[?2004lsyntax error. Last token seen: 2
+Garbled time
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ touch /tmp/at-test.txt | at 2[1P2[1P2[1P2[1P2[1P2[K[1@a[C[1@t[1@ [1@2[1@ [1@m[1@i[1@n[1@ 
+[?2004lsyntax error. Last token seen: min
+Garbled time
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ at now + 2min 
+[?2004lwarning: commands will be executed using /bin/sh
+at Mon Dec 21 20:46:00 2026
+at> touch /tmp/at-test.txt 
+at> <EOT>
+job 55 at Mon Dec 21 20:46:00 2026
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ atq 
+[?2004l55	Mon Dec 21 20:46:00 2026 a ahmed
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ ls -l /tmp/
+[?2004ltotal 52
+-rw-rw-r--. 1 ahmed ahmed    0 ديس 21 20:43 at-test.txt
+-rwxrw-r--. 1 ahmed ahmed  113 ديس 20 16:33 [0m[01;32minfo.sh[0m
+drwx------. 2 root  root  4096 ديس 19 22:03 [01;34msnap-private-tmp[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-colord.service-1w3ejb[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-ModemManager.service-zmiBy5[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-power-profiles-daemon.service-HWmq6a[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-switcheroo-control.service-UlputV[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-logind.service-7nxjkv[0m
+drwx------. 3 root  root  4096 ديس 21 20:02 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-oomd.service-KAGVc4[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-resolved.service-0xHScd[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-timesyncd.service-4e7DXy[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-upower.service-52GbNd[0m
+drwxrwxrwt. 2 root  root  4096 ديس 19 22:03 [30;42mVMwareDnD[0m
+drwx------. 2 root  root  4096 ديس 19 22:03 [01;34mvmware-root_608-2722828967[0m
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ ls -l /tmp/
+[?2004ltotal 52
+-rw-rw-r--. 1 ahmed ahmed    0 ديس 21 20:43 at-test.txt
+-rwxrw-r--. 1 ahmed ahmed  113 ديس 20 16:33 [0m[01;32minfo.sh[0m
+drwx------. 2 root  root  4096 ديس 19 22:03 [01;34msnap-private-tmp[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-colord.service-1w3ejb[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-ModemManager.service-zmiBy5[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-power-profiles-daemon.service-HWmq6a[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-switcheroo-control.service-UlputV[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-logind.service-7nxjkv[0m
+drwx------. 3 root  root  4096 ديس 21 20:02 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-oomd.service-KAGVc4[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-resolved.service-0xHScd[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-timesyncd.service-4e7DXy[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-upower.service-52GbNd[0m
+drwxrwxrwt. 2 root  root  4096 ديس 19 22:03 [30;42mVMwareDnD[0m
+drwx------. 2 root  root  4096 ديس 19 22:03 [01;34mvmware-root_608-2722828967[0m
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ ls -l /tmp/
+[?2004ltotal 52
+-rw-rw-r--. 1 ahmed ahmed    0 ديس 21 20:43 at-test.txt
+-rwxrw-r--. 1 ahmed ahmed  113 ديس 20 16:33 [0m[01;32minfo.sh[0m
+drwx------. 2 root  root  4096 ديس 19 22:03 [01;34msnap-private-tmp[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-colord.service-1w3ejb[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-ModemManager.service-zmiBy5[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-power-profiles-daemon.service-HWmq6a[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-switcheroo-control.service-UlputV[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-logind.service-7nxjkv[0m
+drwx------. 3 root  root  4096 ديس 21 20:02 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-oomd.service-KAGVc4[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-resolved.service-0xHScd[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-timesyncd.service-4e7DXy[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-upower.service-52GbNd[0m
+drwxrwxrwt. 2 root  root  4096 ديس 19 22:03 [30;42mVMwareDnD[0m
+drwx------. 2 root  root  4096 ديس 19 22:03 [01;34mvmware-root_608-2722828967[0m
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ at1 
+[?2004lCommand 'at1' not found, did you mean:
+  command 'atd' from deb at (3.2.5-1ubuntu1)
+  command 'atq' from deb at (3.2.5-1ubuntu1)
+  command 'atc' from deb bsdgames (2.17-29)
+  command 'at' from deb at (3.2.5-1ubuntu1)
+Try: sudo apt install <deb name>
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ at1 [K[K1 [Kq [K[K[Kq 
+[?2004l55	Mon Dec 21 20:46:00 2026 a ahmed
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ date 
+[?2004l21 ديس, 2026 EET 08:45:43 م
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ date [1Patq[C
+[?2004l[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ atq [1@date[C[1Patq[C1[Cls -l /tmp/
+[?2004ltotal 52
+-rw-rw-r--. 1 ahmed ahmed    0 ديس 21 20:46 at-test.txt
+-rwxrw-r--. 1 ahmed ahmed  113 ديس 20 16:33 [0m[01;32minfo.sh[0m
+drwx------. 2 root  root  4096 ديس 19 22:03 [01;34msnap-private-tmp[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-colord.service-1w3ejb[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-ModemManager.service-zmiBy5[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-power-profiles-daemon.service-HWmq6a[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-switcheroo-control.service-UlputV[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-logind.service-7nxjkv[0m
+drwx------. 3 root  root  4096 ديس 21 20:02 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-oomd.service-KAGVc4[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-resolved.service-0xHScd[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-systemd-timesyncd.service-4e7DXy[0m
+drwx------. 3 root  root  4096 ديس 19 22:03 [01;34msystemd-private-8af45edf02b744be85eb9eea2ad31a6a-upower.service-52GbNd[0m
+drwxrwxrwt. 2 root  root  4096 ديس 19 22:03 [30;42mVMwareDnD[0m
+drwx------. 2 root  root  4096 ديس 19 22:03 [01;34mvmware-root_608-2722828967[0m
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ ezit [K[K[K[Kz[Kxit 
+[?2004lexit
+
+Script done on 2026-12-21 20:46:14+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-21 21:19:58+02:00 [TERM="xterm" TTY="/dev/pts/2" COLUMNS="117" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ [H[2J]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ echo ''d'a't'e' '?'[1P'>'/'[1P' '/'t'm'p'/'d'a't'e'.'t'x't'[C | at now + 5min [1@ 
+[?2004lwarning: commands will be executed using /bin/sh
+job 61 at Mon Dec 21 21:26:00 2026
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ atq 
+[?2004l61	Mon Dec 21 21:26:00 2026 a ahmed
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ atrm 61
+[?2004l[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ atq
+[?2004l[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ exo[Kit 
+[?2004lexit
+
+Script done on 2026-12-21 21:21:24+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-21 21:22:16+02:00 [TERM="xterm" TTY="/dev/pts/2" COLUMNS="117" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ systemctl status cron.service 
+[?2004l[?1h=[0;1;32m●[0m cron.service - Regular background program processing daemon[m
+     Loaded: loaded (/lib/systemd/system/cron.service; enabled; vendor preset: enabled)[m
+     Active: [0;1;32mactive (running)[0m since Sat 2026-12-19 22:03:40 EET; 1 day 23h ago[m
+       Docs: man:cron(8)[m
+   Main PID: 653 (cron)[m
+      Tasks: 1 (limit: 7552)[m
+     Memory: 1.0M[m
+        CPU: 2min 40.512s[m
+     CGroup: /system.slice/cron.service[m
+             └─653 /usr/sbin/cron -f -P[m
+[m
+ديس 21 21:20:01 lab-vm CRON[217623]: (CRON) info (No MTA installed, discarding output)[m
+ديس 21 21:20:01 lab-vm CRON[217623]: pam_unix(cron:session): session closed for user root[m
+ديس 21 21:21:02 lab-vm CRON[217981]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)[m
+ديس 21 21:21:02 lab-vm CRON[217982]: (root) CMD (/root/commando2_s3_megalab/test/health.sh )[m
+ديس 21 21:21:02 lab-vm CRON[217981]: (CRON) info (No MTA installed, discarding output)[m
+ديس 21 21:21:02 lab-vm CRON[217981]: pam_unix(cron:session): session closed for user root[m
+ديس 21 21:22:01 lab-vm CRON[218402]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)[m
+ديس 21 21:22:01 lab-vm CRON[218403]: (root) CMD (/root/commando2_s3_megalab/test/health.sh )[m
+ديس 21 21:22:01 lab-vm CRON[218402]: (CRON) info (No MTA installed, discarding output)[m
+ديس 21 21:22:01 lab-vm CRON[218402]: pam_unix(cron:session): session closed for user root[m
+[K[?1l>[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ systemctl is ac[K[K[K-active cron.service 
+[?2004lactive
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ systemctl is-active cron.service [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kenabled cron.service 
+[?2004lenabled
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ exir[Kt 
+[?2004lexit
+
+Script done on 2026-12-21 21:23:04+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-21 21:23:45+02:00 [TERM="xterm" TTY="/dev/pts/2" COLUMNS="117" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ at [K[K[Kcron -e 
+[?2004lcron: invalid option -- 'e'
+usage: cron
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ cron -e [K[K[K--help 
+[?2004lcron: invalid option -- '-'
+usage: cron
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ cron --help [K[K[K[K[K[K[K[K
+cron     crontab  
+]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -r[Ke 
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;31r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[31;1H"/tmp/crontab.c4hnBy/crontab" 23L, 889B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[34m# Edit this file to introduce tasks to be run by cron.
+# [m[2;3H[K[3;1H[34m# Each task to run has to be defined through a single line[m[3;59H[K[4;1H[34m# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command[m
+[1m[34m~                                                                                                                    [25;1H~                                                                                                                    [26;1H~                                                                                                                    [27;1H~                                                                                                                    [28;1H~                                                                                                                    [29;1H~                                                                                                                    [30;1H~                                                                                                                    [m[31;100H1,1[11CAll[1;1H[?25h[?12$p[?25l[31;90H~@k[1;1H[31;90H   [2;1H[31;100H2[2;1H[?25h[?25l[31;90H~@k[2;1H[31;90H   [3;1H[31;100H3[3;1H[?25h[?25l[31;90H~@k[3;1H[31;90H   [4;1H[31;100H4[4;1H[?25h[?25l[31;90H~@k[4;1H[31;90H   [5;1H[31;100H5[5;1H[?25h[?25l[31;100H6[6;1H[?25h[?25l[31;90H~@k[6;1H[31;90H   [7;1H[31;100H7[7;1H[?25h[?25l[31;90H~@k[7;1H[31;90H   [8;1H[31;100H8[8;1H[?25h[?25l[31;90H~@k[8;1H[31;90H   [9;1H[31;100H9[9;1H[?25h[?25l[31;90H~@k[9;1H[31;90H   [10;1H[31;100H10,1[10;1H[?25h[?25l[31;90H~@k[10;1H[31;90H   [11;1H[31;101H1[11;1H[?25h[?25l[31;90H~@k[11;1H[31;90H   [12;1H[31;101H2[12;1H[?25h[?25l[31;101H3[13;1H[?25h[?25l[31;90H~@k[13;1H[31;90H   [14;1H[31;101H4[14;1H[?25h[?25l[31;90H~@k[14;1H[31;90H   [15;1H[31;101H5[15;1H[?25h[?25l[31;90H~@k[15;1H[31;90H   [16;1H[31;101H6[16;1H[?25h[?25l[31;90H~@k[16;1H[31;90H   [17;1H[31;101H7[17;1H[?25h[?25l[31;90H~@k[17;1H[31;90H   [18;1H[31;101H8[18;1H[?25h[?25l[31;101H9[19;1H[?25h[?25l[31;90H~@k[19;1H[31;90H   [20;1H[31;100H20[20;1H[?25h[?25l[31;90H~@k[20;1H[31;90H   [21;1H[31;101H1[21;1H[?25h[?25l[31;90H~@k[21;1H[31;90H   [22;1H[31;101H2[22;1H[?25h[?25l[31;90H~@k[22;1H[31;90H   [23;1H[31;101H3[23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [23;1H[?25h[?25l[31;90H^M[23;1H[31;90H  [23;1H[?25h[?25l[31;90Hi[23;1H[31;90H [23;1H[31;1H[1m-- INSERT --[m[31;13H[K[31;100H23,1[10CAll[23;1H[?25h[?25l[23;1H[K[24;1H[34m# m h  dom mon dow   command[m[24;29H[K[31;101H4[24;1H[?25h[?25l[23;1H[34m# m h  dom mon dow   command[m
+[1m[34m~                                                                                                                    [m[31;101H3[23;1H[?25h[?25l[31;103H2[23;2H[?25h[?25l[31;103H3[23;3H[?25h[?25l[31;103H4[23;4H[?25h[?25l[31;103H6[23;6H[?25h[?25l[31;103H7[23;7H[?25h[?25l[31;103H8[23;8H[?25h[?25l[31;103H10[23;10H[?25h[?25l[31;104H1[23;11H[?25h[?25l[31;104H3[23;13H[?25h[?25l[31;104H4[23;14H[?25h[?25l[31;104H5[23;15H[?25h[?25l[31;104H6[23;16H[?25h[?25l[31;104H7[23;17H[?25h[?25l[31;104H8[23;18H[?25h[?25l[31;104H9[23;19H[?25h[?25l[31;103H20[23;20H[?25h[?25l[31;104H1[23;21H[?25h[?25l[31;104H2[23;22H[?25h[?25l[31;104H4[23;24H[?25h[?25l[31;104H5[23;25H[?25h[?25l[31;104H6[23;26H[?25h[?25l[31;104H7[23;27H[?25h[?25l[31;104H8[23;28H[?25h[?25l[31;104H9[23;29H[?25h[?25l[24;1H[K[31;101H4,1 [24;1H[?25h[?25l[25;1H[K[31;101H5[25;1H[?25h[?25l[31;101H4[24;1H[?25h[?25l[25;30r[25;1H[L[1;31r[31;100H[K[31;100H25,1[10CAll[25;1H[?25h[?25l[31m*[m[31;103H2[25;2H[?25h[?25l[31;103H3[25;3H[?25h[?25l[35m *[m[31;103H4[25;4H[?25h[?25l[31;103H5[25;5H[?25h[?25l[32m *[m[31;103H6[25;6H[?25h[?25l[31;103H7[25;7H[?25h[?25l[31m *[m[31;103H8[25;8H[?25h[?25l[31;103H9[25;9H[?25h[?25l[35m *[m[31;103H10[25;10H[?25h[?25l[31;104H1[25;11H[?25h[?25l[33m*[m[31;104H2[25;12H[?25h[?25l[33m [m[31;104H3[25;13H[?25h[?25l[25;12H[K[31;104H2[25;12H[?25h[?25l[25;11H[K[31;104H1[25;11H[?25h[?25l[33md[m[31;104H2[25;12H[?25h[?25l[33ma[m[31;104H3[25;13H[?25h[?25l[33mt[m[31;104H4[25;14H[?25h[?25l[33me[m[31;104H5[25;15H[?25h[?25l[33m [m[31;104H6[25;16H[?25h[?25l[33m>[m[31;104H7[25;17H[?25h[?25l[33m/[m[31;104H8[25;18H[?25h[?25l[33mt[m[31;104H9[25;19H[?25h[?25l[33mm[m[31;103H20[25;20H[?25h[?25l[33mp[m[31;104H1[25;21H[?25h[?25l[33m    [m[31;104H2-25[25;25H[?25h[?25l[25;21H[K[31;104H1   [25;21H[?25h[?25l[33mc[m[31;104H2[25;22H[?25h[?25l[33mr[m[31;104H3[25;23H[?25h[?25l[33mo[m[31;104H4[25;24H[?25h[?25l[25;23H[K[31;104H3[25;23H[?25h[?25l[25;22H[K[31;104H2[25;22H[?25h[?25l[25;21H[K[31;104H1[25;21H[?25h[?25l[33m/[m[31;104H2[25;22H[?25h[?25l[33mc[m[31;104H3[25;23H[?25h[?25l[33mr[m[31;104H4[25;24H[?25h[?25l[33mo[m[31;104H5[25;25H[?25h[?25l[33mn[m[31;104H6[25;26H[?25h[?25l[33m-[m[31;104H7[25;27H[?25h[?25l[33mt[m[31;104H8[25;28H[?25h[?25l[33me[m[31;104H9[25;29H[?25h[?25l[33mx[m[31;103H30[25;30H[?25h[?25l[33mt[m[31;104H1[25;31H[?25h[?25l[33m.[m[31;104H2[25;32H[?25h[?25l[33mt[m[31;104H3[25;33H[?25h[?25l[33mx[m[31;104H4[25;34H[?25h[?25l[33mt[m[31;104H5[25;35H[?25h[31;1H[K[25;34H[?25l[31;90H^[[25;34H[31;90H  [25;35H[31;100H25,34[9CAll[25;34H[?25h[?25l[31;90H:[25;34H[31;90H[K[31;1H:[?25hwq[?25l[?2004l[>4;m"crontab.c4hnBy/crontab" 26L, 926B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?25h[>4;m[?1049l[23;0;0tcrontab: installing new crontab
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -e [K[K[K--help
+[?2004lcrontab: invalid option -- '-'
+crontab: usage error: unrecognized option
+usage:	crontab [-u user] file
+	crontab [ -u user ] [ -i ] { -e | -l | -r }
+		(default operation is replace, per 1003.2)
+	-e	(edit user's crontab)
+	-l	(list user's crontab)
+	-r	(delete user's crontab)
+	-i	(prompt before deleting user's crontab)
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab --help[K[K[K[K[Kl
+[?2004l# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+
+* * * * * date >/tmp/cron-text.txt
+
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ cat /tmp/cto[K[K[K[K[K[K[K[K[K[K[K[Kcrontab -l-help[3Pe 
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;31r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[31;1H"/tmp/crontab.HPuPpF/crontab" 26L, 926B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[34m# Edit this file to introduce tasks to be run by cron.
+# [m[2;3H[K[3;1H[34m# Each task to run has to be defined through a single line[m[3;59H[K[4;1H[34m# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command[m
+
+[31m*[m[35m *[m[32m *[m[31m *[m[35m *[m [33mdate >/tmp/cron-text.txt[m
+
+[1m[34m~                                                                                                                    [28;1H~                                                                                                                    [29;1H~                                                                                                                    [30;1H~                                                                                                                    [m[31;100H1,1[11CAll[1;1H[?25h[?12$p[?25l[31;90H~@k[1;1H[31;90H   [2;1H[31;100H2[2;1H[?25h[?25l[31;90H~@k[2;1H[31;90H   [3;1H[31;100H3[3;1H[?25h[?25l[31;90H~@k[3;1H[31;90H   [4;1H[31;100H4[4;1H[?25h[?25l[31;90H~@k[4;1H[31;90H   [5;1H[31;100H5[5;1H[?25h[?25l[31;90H~@k[5;1H[31;90H   [6;1H[31;100H6[6;1H[?25h[?25l[31;90H~@k[6;1H[31;90H   [7;1H[31;100H7[7;1H[?25h[?25l[31;90H~@k[7;1H[31;90H   [8;1H[31;100H8[8;1H[?25h[?25l[31;90H~@k[8;1H[31;90H   [9;1H[31;100H9[9;1H[?25h[?25l[31;90H~@k[9;1H[31;90H   [10;1H[31;100H10,1[10;1H[?25h[?25l[31;90H~@k[10;1H[31;90H   [11;1H[31;101H1[11;1H[?25h[?25l[31;90H~@k[11;1H[31;90H   [12;1H[31;101H2[12;1H[?25h[?25l[31;90H~@k[12;1H[31;90H   [13;1H[31;101H3[13;1H[?25h[?25l[31;90H~@k[13;1H[31;90H   [14;1H[31;101H4[14;1H[?25h[?25l[31;90H~@k[14;1H[31;90H   [15;1H[31;101H5[15;1H[?25h[?25l[31;90H~@k[15;1H[31;90H   [16;1H[31;101H6[16;1H[?25h[?25l[31;101H7[17;1H[?25h[?25l[31;90H~@k[17;1H[31;90H   [18;1H[31;101H8[18;1H[?25h[?25l[31;90H~@k[18;1H[31;90H   [19;1H[31;101H9[19;1H[?25h[?25l[31;90H~@k[19;1H[31;90H   [20;1H[31;100H20[20;1H[?25h[?25l[31;90H~@k[20;1H[31;90H   [21;1H[31;101H1[21;1H[?25h[?25l[31;90H~@k[21;1H[31;90H   [22;1H[31;101H2[22;1H[?25h[?25l[31;101H3[23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [24;1H[31;101H4,0-1[24;1H[?25h[?25l[31;101H5,1  [25;1H[?25h[?25l[31;90H~@k[25;1H[31;90H   [26;1H[31;101H6,0-1[26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [25;1H[31;101H5,1  [25;1H[?25h[?25l[31;90H~@k[25;1H[31;90H   [25;2H[31;103H2[25;2H[?25h[?25l[31;90H~@k[25;2H[31;90H   [25;3H[31;103H3[25;3H[?25h[?25l[31;103H4[25;4H[?25h[?25l[31;90H~@k[25;4H[31;90H   [25;5H[31;103H5[25;5H[?25h[?25l[31;90H~@k[25;5H[31;90H   [25;6H[31;103H6[25;6H[?25h[?25l[31;90H~@k[25;6H[31;90H   [25;7H[31;103H7[25;7H[?25h[?25l[31;90H~@k[25;7H[31;90H   [25;8H[31;103H8[25;8H[?25h[?25l[31;103H9[25;9H[?25h[?25l[31;90H~@k[25;9H[31;90H   [25;10H[31;103H10[25;10H[?25h[?25l[31;90H~@k[25;10H[31;90H   [25;11H[31;104H1[25;11H[?25h[?25l[31;104H2[25;12H[?25h[?25l[31;90H~@k[25;12H[31;90H   [25;13H[31;104H3[25;13H[?25h[?25l[31;90H~@k[25;13H[31;90H   [25;14H[31;104H4[25;14H[?25h[?25l[31;90H~@k[25;14H[31;90H   [25;15H[31;104H5[25;15H[?25h[?25l[31;90H~@k[25;15H[31;90H   [25;16H[31;104H6[25;16H[?25h[?25l[31;90H~@k[25;16H[31;90H   [25;17H[31;104H7[25;17H[?25h[?25l[31;90H<20>[25;17H[31;90H    [25;18H[31;104H8[25;18H[?25h[?25l[31;90H~@k[25;18H[31;90H   [25;17H[31;104H7[25;17H[?25h[?25l[31;90Hi[25;17H[31;90H [25;17H[31;1H[1m-- INSERT --[m[31;13H[K[31;100H25,17[9CAll[25;17H[?25h[?25l[33m /tmp/cron-text.txt[m[31;104H8[25;18H[?25h[31;1H[K[25;17H[?25l[31;90H^[[25;17H[31;90H  [25;18H[31;100H25,17[9CAll[25;17H[?25h[?25l[31;90H:[25;17H[31;90H[K[31;1H:[?25hwq[?25l[?2004l[>4;m"crontab.HPuPpF/crontab" 26L, 927B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?25h[>4;m[?1049l[23;0;0tcrontab: installing new crontab
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -e [1Pl-help[3Pe [1@ --help[C[1Ptab -e[C-helpl[K[K[K-l 
+[?2004l# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+
+* * * * * date > /tmp/cron-text.txt
+
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ cat /rm[K[Ktmp/c[K[K[K[K[K[K[K[K[K[Kexit 
+[?2004lexit
+
+Script done on 2026-12-21 21:26:07+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-21 21:27:08+02:00 [TERM="xterm" TTY="/dev/pts/2" COLUMNS="117" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -e 
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;31r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[31;1H"/tmp/crontab.zzITXR/crontab" 26L, 927B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[34m# Edit this file to introduce tasks to be run by cron.
+# [m[2;3H[K[3;1H[34m# Each task to run has to be defined through a single line[m[3;59H[K[4;1H[34m# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command[m
+
+[31m*[m[35m *[m[32m *[m[31m *[m[35m *[m [33mdate > /tmp/cron-text.txt[m
+
+[1m[34m~                                                                                                                    [28;1H~                                                                                                                    [29;1H~                                                                                                                    [30;1H~                                                                                                                    [m[31;100H1,1[11CAll[1;1H[?25h[?12$p[?25l[31;90H~@k[1;1H[31;90H   [2;1H[31;100H2[2;1H[?25h[?25l[31;90H~@k[2;1H[31;90H   [3;1H[31;100H3[3;1H[?25h[?25l[31;90H~@k[3;1H[31;90H   [4;1H[31;100H4[4;1H[?25h[?25l[31;90H~@k[4;1H[31;90H   [5;1H[31;100H5[5;1H[?25h[?25l[31;90H~@k[5;1H[31;90H   [6;1H[31;100H6[6;1H[?25h[?25l[31;90H~@k[6;1H[31;90H   [7;1H[31;100H7[7;1H[?25h[?25l[31;90H~@k[7;1H[31;90H   [8;1H[31;100H8[8;1H[?25h[?25l[31;100H9[9;1H[?25h[?25l[31;90H~@k[9;1H[31;90H   [10;1H[31;100H10,1[10;1H[?25h[?25l[31;90H~@k[10;1H[31;90H   [11;1H[31;101H1[11;1H[?25h[?25l[31;90H~@k[11;1H[31;90H   [12;1H[31;101H2[12;1H[?25h[?25l[31;90H~@k[12;1H[31;90H   [13;1H[31;101H3[13;1H[?25h[?25l[31;101H4[14;1H[?25h[?25l[31;90H~@k[14;1H[31;90H   [15;1H[31;101H5[15;1H[?25h[?25l[31;90H~@k[15;1H[31;90H   [16;1H[31;101H6[16;1H[?25h[?25l[31;90H~@k[16;1H[31;90H   [17;1H[31;101H7[17;1H[?25h[?25l[31;90H~@k[17;1H[31;90H   [18;1H[31;101H8[18;1H[?25h[?25l[31;101H9[19;1H[?25h[?25l[31;90H~@k[19;1H[31;90H   [20;1H[31;100H20[20;1H[?25h[?25l[31;90H~@k[20;1H[31;90H   [21;1H[31;101H1[21;1H[?25h[?25l[31;101H2[22;1H[?25h[?25l[31;90H~@k[22;1H[31;90H   [23;1H[31;101H3[23;1H[?25h[?25l[31;101H4,0-1[24;1H[?25h[?25l[31;90H~@k[24;1H[31;90H   [25;1H[31;101H5,1  [25;1H[?25h[?25l[31;90H~@k[25;1H[31;90H   [26;1H[31;101H6,0-1[26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [25;1H[31;101H5,1  [25;1H[?25h[?25l[31;90H~@k[25;1H[31;90H   [25;2H[31;103H2[25;2H[?25h[?25l[31;90H~@k[25;2H[31;90H   [25;3H[31;103H3[25;3H[?25h[?25l[31;90H~@k[25;3H[31;90H   [25;4H[31;103H4[25;4H[?25h[?25l[31;103H5[25;5H[?25h[?25l[31;90H~@k[25;5H[31;90H   [25;6H[31;103H6[25;6H[?25h[?25l[31;103H7[25;7H[?25h[?25l[31;90H~@k[25;7H[31;90H   [25;8H[31;103H8[25;8H[?25h[?25l[31;90H~@k[25;8H[31;90H   [25;9H[31;103H9[25;9H[?25h[?25l[31;103H10[25;10H[?25h[?25l[31;90H~@k[25;10H[31;90H   [25;11H[31;104H1[25;11H[?25h[?25l[31;90H~@k[25;11H[31;90H   [25;12H[31;104H2[25;12H[?25h[?25l[31;104H3[25;13H[?25h[?25l[31;90H~@k[25;13H[31;90H   [25;14H[31;104H4[25;14H[?25h[?25l[31;104H5[25;15H[?25h[?25l[31;90H~@k[25;15H[31;90H   [25;16H[31;104H6[25;16H[?25h[?25l[31;90H~@k[25;16H[31;90H   [25;17H[31;104H7[25;17H[?25h[?25l[31;90H>[25;17H[?25h[?25l[31;91Hi[25;17H[?25h[?25l[31;92H>[25;17H[31;90H   [25;17H[?25h[?25l[31;90H>[25;17H[?25h[?25l[31;91Hi[25;17H[?25h[?25l[31;92Hi[25;17H[31;90H   [25;17H[?25h[?25l[31;90H>[25;17H[?25h[?25l[31;91H~@k[25;17H[31;90H    [25;9H[31m        *[m[35m *[m[32m *[m[31m *[m[35m *[m [33mdate > /tmp/cron-text.txt[m[31;103H2-9[25;9H[?25h[?25l[31;90H~@k[25;9H[31;90H   [25;8H[31;103H1-8[25;8H[?25h[?25l[31;90H~@k[25;8H[31;90H   [24;1H[31;101H4,0-1[24;1H[?25h[?25l[31;90H^[[24;1H[31;90H  [24;1H[31;90H^[[24;1H[31;90H  [24;1H[?25h[?25l[31;90H:[24;1H[31;1H[K[31;1H:[?25hq![?25l[?2004l[>4;m[23;2t[23;1t[31;1H[K[31;1H[?1004l[?2004l[?1l>[?25h[>4;m[?1049l[23;0;0tNo modification made
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -e 
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;31r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[31;1H"/tmp/crontab.nACHsb/crontab" 26L, 927B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[34m# Edit this file to introduce tasks to be run by cron.
+# [m[2;3H[K[3;1H[34m# Each task to run has to be defined through a single line[m[3;59H[K[4;1H[34m# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command[m
+
+[31m*[m[35m *[m[32m *[m[31m *[m[35m *[m [33mdate > /tmp/cron-text.txt[m
+
+[1m[34m~                                                                                                                    [28;1H~                                                                                                                    [29;1H~                                                                                                                    [30;1H~                                                                                                                    [m[31;100H1,1[11CAll[1;1H[?25h[?12$p[?25l[31;90H~@k[1;1H[31;90H   [2;1H[31;100H2[2;1H[?25h[?25l[31;90H~@k[2;1H[31;90H   [3;1H[31;100H3[3;1H[?25h[?25l[31;90H~@k[3;1H[31;90H   [4;1H[31;100H4[4;1H[?25h[?25l[31;90H~@k[4;1H[31;90H   [5;1H[31;100H5[5;1H[?25h[?25l[31;90H~@k[5;1H[31;90H   [4;1H[31;100H4[4;1H[?25h[?25l[31;90H~@k[4;1H[31;90H   [5;1H[31;100H5[5;1H[?25h[?25l[31;90H~@k[5;1H[31;90H   [6;1H[31;100H6[6;1H[?25h[?25l[31;90H~@k[6;1H[31;90H   [7;1H[31;100H7[7;1H[?25h[?25l[31;90H~@k[7;1H[31;90H   [8;1H[31;100H8[8;1H[?25h[?25l[31;100H9[9;1H[?25h[?25l[31;90H~@k[9;1H[31;90H   [10;1H[31;100H10,1[10;1H[?25h[?25l[31;90H~@k[10;1H[31;90H   [11;1H[31;101H1[11;1H[?25h[?25l[31;90H~@k[11;1H[31;90H   [12;1H[31;101H2[12;1H[?25h[?25l[31;90H~@k[12;1H[31;90H   [13;1H[31;101H3[13;1H[?25h[?25l[31;90H~@k[13;1H[31;90H   [14;1H[31;101H4[14;1H[?25h[?25l[31;90H~@k[14;1H[31;90H   [15;1H[31;101H5[15;1H[?25h[?25l[31;90H~@k[15;1H[31;90H   [16;1H[31;101H6[16;1H[?25h[?25l[31;90H~@k[16;1H[31;90H   [17;1H[31;101H7[17;1H[?25h[?25l[31;90H~@k[17;1H[31;90H   [18;1H[31;101H8[18;1H[?25h[?25l[31;90H~@k[18;1H[31;90H   [19;1H[31;101H9[19;1H[?25h[?25l[31;90H~@k[19;1H[31;90H   [20;1H[31;100H20[20;1H[?25h[?25l[31;90H~@k[20;1H[31;90H   [21;1H[31;101H1[21;1H[?25h[?25l[31;90H~@k[21;1H[31;90H   [22;1H[31;101H2[22;1H[?25h[?25l[31;90H~@k[22;1H[31;90H   [23;1H[31;101H3[23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [24;1H[31;101H4,0-1[24;1H[?25h[?25l[31;90H~@k[24;1H[31;90H   [25;1H[31;101H5,1  [25;1H[?25h[?25l[31;90H~@k[25;1H[31;90H   [26;1H[31;101H6,0-1[26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [25;1H[31;101H5,1  [25;1H[?25h[?25l[31;90Hi[25;1H[31;90H [25;1H[31;1H[1m-- INSERT --[m[31;13H[K[31;100H25,1[10CAll[25;1H[?25h[?25l[31;103H2[25;2H[?25h[?25l[31;103H3[25;3H[?25h[?25l[31;103H4[25;4H[?25h[?25l[31;103H6[25;6H[?25h[?25l[31;103H8[25;8H[?25h[?25l[31;103H9[25;9H[?25h[?25l[31;103H10[25;10H[?25h[?25l[31;104H1[25;11H[?25h[?25l[31;104H2[25;12H[?25h[?25l[31;104H3[25;13H[?25h[?25l[31;104H4[25;14H[?25h[?25l[31;104H5[25;15H[?25h[?25l[31;104H6[25;16H[?25h[?25l[31;104H7[25;17H[?25h[?25l[31;104H8[25;18H[?25h[?25l[31;104H9[25;19H[?25h[?25l[31;103H20[25;20H[?25h[?25l[31;104H1[25;21H[?25h[?25l[31;104H2[25;22H[?25h[?25l[31;104H3[25;23H[?25h[?25l[31;104H4[25;24H[?25h[?25l[31;104H5[25;25H[?25h[?25l[31;104H6[25;26H[?25h[?25l[31;104H7[25;27H[?25h[?25l[31;104H8[25;28H[?25h[?25l[31;104H9[25;29H[?25h[?25l[31;103H31[25;31H[?25h[?25l[31;104H2[25;32H[?25h[?25l[33m.txt[m[25;35H[K[31;104H1[25;31H[?25h[?25l[33m.txt[m[25;34H[K[31;104H0[25;30H[?25h[?25l[33m.txt[m[25;33H[K[31;103H29[25;29H[?25h[?25l[33me.txt[m[31;103H30[25;30H[?25h[?25l[33ms.txt[m[31;104H1[25;31H[?25h[?25l[33mt.txt[m[31;104H2[25;32H[?25h[?25l[31;104H1[25;31H[?25h[?25l[31;104H0[25;30H[?25h[?25l[31;103H29[25;29H[?25h[?25l[31;104H8[25;28H[?25h[?25l[31;104H7[25;27H[?25h[?25l[31;104H5[25;25H[?25h[?25l[31;104H4[25;24H[?25h[?25l[31;104H3[25;23H[?25h[?25l[31;104H1[25;21H[?25h[?25l[31;103H19[25;19H[?25h[?25l[31;104H8[25;18H[?25h[?25l[31;104H7[25;17H[?25h[?25l[33m> /tmp/cron-test.txt[m[31;104H8[25;18H[?25h[31;1H[K[25;17H[?25l[31;90H^[[25;17H[31;90H  [25;18H[31;100H25,17[9CAll[25;17H[?25h[?25l[31;90H:[25;17H[31;90H[K[31;1H:[?25hwq[?25l[?2004l[>4;m"crontab.nACHsb/crontab" 26L, 928B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?25h[>4;m[?1049l[23;0;0tcrontab: installing new crontab
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -e [6Pexit[C[6@crontab -e[C[6Pexit[C[6@crontab -e[C[Kcat /e[Ktmp/[K[K[K[K[K[K[K[K[Kexit[K[K[K[Kcrontab -l
+[?2004l# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+
+* * * * * date >> /tmp/cron-test.txt
+
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ ca[K[Kexit 
+[?2004lexit
+
+Script done on 2026-12-21 21:28:02+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-21 21:33:05+02:00 [TERM="xterm" TTY="/dev/pts/2" COLUMNS="117" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crot[Kntab -e 
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;31r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[31;1H"/tmp/crontab.069Y6w/crontab" 26L, 928B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[34m# Edit this file to introduce tasks to be run by cron.
+# [m[2;3H[K[3;1H[34m# Each task to run has to be defined through a single line[m[3;59H[K[4;1H[34m# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command[m
+
+[31m*[m[35m *[m[32m *[m[31m *[m[35m *[m [33mdate >> /tmp/cron-test.txt[m
+
+[1m[34m~                                                                                                                    [28;1H~                                                                                                                    [29;1H~                                                                                                                    [30;1H~                                                                                                                    [m[31;100H1,1[11CAll[1;1H[?25h[?12$p[?25l[31;90H~@k[1;1H[31;90H   [2;1H[31;100H2[2;1H[?25h[?25l[31;90H~@k[2;1H[31;90H   [3;1H[31;100H3[3;1H[?25h[?25l[31;90H~@k[3;1H[31;90H   [4;1H[31;100H4[4;1H[?25h[?25l[31;90H~@k[4;1H[31;90H   [5;1H[31;100H5[5;1H[?25h[?25l[31;100H6[6;1H[?25h[?25l[31;90H~@k[6;1H[31;90H   [7;1H[31;100H7[7;1H[?25h[?25l[31;90H~@k[7;1H[31;90H   [8;1H[31;100H8[8;1H[?25h[?25l[31;90H~@k[8;1H[31;90H   [9;1H[31;100H9[9;1H[?25h[?25l[31;100H10,1[10;1H[?25h[?25l[31;90H~@k[10;1H[31;90H   [11;1H[31;101H1[11;1H[?25h[?25l[31;101H2[12;1H[?25h[?25l[31;90H~@k[12;1H[31;90H   [13;1H[31;101H3[13;1H[?25h[?25l[31;90H~@k[13;1H[31;90H   [14;1H[31;101H4[14;1H[?25h[?25l[31;90H~@k[14;1H[31;90H   [15;1H[31;101H5[15;1H[?25h[?25l[31;101H6[16;1H[?25h[?25l[31;90H~@k[16;1H[31;90H   [17;1H[31;101H7[17;1H[?25h[?25l[31;90H~@k[17;1H[31;90H   [18;1H[31;101H8[18;1H[?25h[?25l[31;90H~@k[18;1H[31;90H   [19;1H[31;101H9[19;1H[?25h[?25l[31;90H~@k[19;1H[31;90H   [20;1H[31;100H20[20;1H[?25h[?25l[31;90H~@k[20;1H[31;90H   [21;1H[31;101H1[21;1H[?25h[?25l[31;101H2[22;1H[?25h[?25l[31;90H~@k[22;1H[31;90H   [23;1H[31;101H3[23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [24;1H[31;101H4,0-1[24;1H[?25h[?25l[31;90H~@k[24;1H[31;90H   [25;1H[31;101H5,1  [25;1H[?25h[?25l[31;90H~@k[25;1H[31;90H   [26;1H[31;101H6,0-1[26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H0[26;1H[31;90H [26;1H[?25h[?25l[31;90Hi[26;1H[31;90H [26;1H[31;1H[1m-- INSERT --[m[31;13H[K[31;100H26,1[10CAll[26;1H[?25h[?25l[31m0[m[31;103H2[26;2H[?25h[?25l[31;103H3[26;3H[?25h[?25l[35m 2[m[31;103H4[26;4H[?25h[?25l[31;103H5[26;5H[?25h[?25l[32m *[m[31;103H6[26;6H[?25h[?25l[31;103H7[26;7H[?25h[?25l[31m *[m[31;103H8[26;8H[?25h[?25l[31;103H9[26;9H[?25h[?25l[35m *[m[31;103H10[26;10H[?25h[?25l[31;104H1[26;11H[?25h[?25l[33me[m[31;104H2[26;12H[?25h[?25l[33mh[m[31;104H3[26;13H[?25h[?25l[26;12H[K[31;104H2[26;12H[?25h[?25l[33mx[m[31;104H3[26;13H[?25h[?25l[33mh[m[31;104H4[26;14H[?25h[?25l[33mo[m[31;104H5[26;15H[?25h[?25l[26;14H[K[31;104H4[26;14H[?25h[?25l[26;13H[K[31;104H3[26;13H[?25h[?25l[26;12H[K[31;104H2[26;12H[?25h[?25l[33mc[m[31;104H3[26;13H[?25h[?25l[33mh[m[31;104H4[26;14H[?25h[?25l[33mo[m[31;104H5[26;15H[?25h[?25l[33m [m[31;104H6[26;16H[?25h[?25l[33m"[m[31;104H7[26;17H[?25h[?25l[33m"[m[31;104H8[26;18H[?25h[?25l[31;104H7[26;17H[?25h[?25l[33mt"[m[31;104H8[26;18H[?25h[?25l[33mh"[m[31;104H9[26;19H[?25h[?25l[33me"[m[31;103H20[26;20H[?25h[?25l[33m "[m[31;104H1[26;21H[?25h[?25l[33mt"[m[31;104H2[26;22H[?25h[?25l[33mi"[m[31;104H3[26;23H[?25h[?25l[33mm"[m[31;104H4[26;24H[?25h[?25l[33me"[m[31;104H5[26;25H[?25h[?25l[33m "[m[31;104H6[26;26H[?25h[?25l[33mi"[m[31;104H7[26;27H[?25h[?25l[33ms"[m[31;104H8[26;28H[?25h[?25l[33m "[m[31;104H9[26;29H[?25h[?25l[33m2"[m[31;103H30[26;30H[?25h[?25l[33m "[m[31;104H1[26;31H[?25h[?25l[33ma"[m[31;104H2[26;32H[?25h[?25l[33mm"[m[31;104H3[26;33H[?25h[?25l[33m "[m[31;104H4[26;34H[?25h[?25l[31;104H5[26;35H[?25h[?25l[33m [m[31;104H6[26;36H[?25h[?25l[33m>[m[31;104H7[26;37H[?25h[?25l[33m>[m[31;104H8[26;38H[?25h[?25l[33m [m[31;104H9[26;39H[?25h[?25l[33m/[m[31;103H40[26;40H[?25h[?25l[33mt[m[31;104H1[26;41H[?25h[?25l[33mm[m[31;104H2[26;42H[?25h[?25l[33mp[m[31;104H3[26;43H[?25h[?25l[33m/[m[31;104H4[26;44H[?25h[?25l[33md[m[31;104H5[26;45H[?25h[?25l[33ma[m[31;104H6[26;46H[?25h[?25l[33mi[m[31;104H7[26;47H[?25h[?25l[33ml[m[31;104H8[26;48H[?25h[?25l[33mt[m[31;104H9[26;49H[?25h[?25l[26;48H[K[31;104H8[26;48H[?25h[?25l[33my[m[31;104H9[26;49H[?25h[?25l[33m-[m[31;103H50[26;50H[?25h[?25l[33mt[m[31;104H1[26;51H[?25h[?25l[33ma[m[31;104H2[26;52H[?25h[?25l[33ms[m[31;104H3[26;53H[?25h[?25l[33mk[m[31;104H4[26;54H[?25h[?25l[33m.[m[31;104H5[26;55H[?25h[?25l[33mt[m[31;104H6[26;56H[?25h[?25l[33mx[m[31;104H7[26;57H[?25h[?25l[33mt[m[31;104H8[26;58H[?25h[31;1H[K[26;57H[?25l[31;90H^[[26;57H[31;90H  [26;58H[31;100H26,57[9CAll[26;57H[?25h[?25l[31;90H:[26;57H[31;90H[K[31;1H:[?25hwq[?25l[?2004l[>4;m"crontab.069Y6w/crontab" 26L, 985B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?25h[>4;m[?1049l[23;0;0tcrontab: installing new crontab
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ ls /var/spool/cron/crontabs/ahmed 
+[?2004lls: cannot access '/var/spool/cron/crontabs/ahmed': Permission denied
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ ls /var/spool/cron/crontabs/ahmed [1@s[1@u[1@d[1@o[1@ 
+[?2004l/var/spool/cron/crontabs/ahmed
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ sudo ls /var/spool/cron/crontabs/ahmed [1P[1P[1@c[1@a[1@t
+[?2004l# DO NOT EDIT THIS FILE - edit the master and reinstall.
+# (/tmp/crontab.069Y6w/crontab installed on Mon Dec 21 21:39:35 2026)
+# (Cron version -- $Id: crontab.c,v 2.13 1994/01/17 03:20:37 vixie Exp $)
+# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+
+* * * * * date >> /tmp/cron-test.txt
+0 2 * * * echo "the time is 2 am " >> /tmp/daily-task.txt
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ exit 
+[?2004lexit
+
+Script done on 2026-12-21 21:39:58+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-21 21:41:03+02:00 [TERM="xterm" TTY="/dev/pts/2" COLUMNS="117" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -l 
+[?2004l# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+
+* * * * * date >> /tmp/cron-test.txt
+0 2 * * * echo "the time is 2 am " >> /tmp/daily-task.txt
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ ca[K[Ksudo cat /var/spool/cron/crontabs/ahmed 
+[?2004l# DO NOT EDIT THIS FILE - edit the master and reinstall.
+# (/tmp/crontab.069Y6w/crontab installed on Mon Dec 21 21:39:35 2026)
+# (Cron version -- $Id: crontab.c,v 2.13 1994/01/17 03:20:37 vixie Exp $)
+# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+
+* * * * * date >> /tmp/cron-test.txt
+0 2 * * * echo "the time is 2 am " >> /tmp/daily-task.txt
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -e
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;31r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[31;1H"/tmp/crontab.klTxHL/crontab" 26L, 985B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[34m# Edit this file to introduce tasks to be run by cron.
+# [m[2;3H[K[3;1H[34m# Each task to run has to be defined through a single line[m[3;59H[K[4;1H[34m# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command[m
+
+[31m*[m[35m *[m[32m *[m[31m *[m[35m *[m [33mdate >> /tmp/cron-test.txt[m
+[31m0[m[35m 2[m[32m *[m[31m *[m[35m *[m [33mecho "the time is 2 am " >> /tmp/daily-task.txt[m
+[1m[34m~                                                                                                                    [28;1H~                                                                                                                    [29;1H~                                                                                                                    [30;1H~                                                                                                                    [m[31;100H1,1[11CAll[1;1H[?25h[?12$p[?25l[31;90H:[1;1H[31;1H[K[31;1H:[?25hwq[?25l[?2004l[>4;m"crontab.klTxHL/crontab" 26L, 985B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?25h[>4;m[?1049l[23;0;0tcrontab: installing new crontab
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -e
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;31r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[31;1H"/tmp/crontab.dTEtPT/crontab" 26L, 985B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[34m# Edit this file to introduce tasks to be run by cron.
+# [m[2;3H[K[3;1H[34m# Each task to run has to be defined through a single line[m[3;59H[K[4;1H[34m# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command[m
+
+[31m*[m[35m *[m[32m *[m[31m *[m[35m *[m [33mdate >> /tmp/cron-test.txt[m
+[31m0[m[35m 2[m[32m *[m[31m *[m[35m *[m [33mecho "the time is 2 am " >> /tmp/daily-task.txt[m
+[1m[34m~                                                                                                                    [28;1H~                                                                                                                    [29;1H~                                                                                                                    [30;1H~                                                                                                                    [m[31;100H1,1[11CAll[1;1H[?25h[?12$p[?25l[31;90H~@k[1;1H[31;90H   [2;1H[31;100H2[2;1H[?25h[?25l[31;90Hi[2;1H[31;90H [2;1H[31;1H[1m-- INSERT --[m[31;13H[K[31;100H2,1[11CAll[2;1H[?25h[?25l[31;100H3[3;1H[?25h[?25l[31;100H4[4;1H[?25h[?25l[31;100H5[5;1H[?25h[?25l[31;100H7[7;1H[?25h[?25l[31;100H8[8;1H[?25h[?25l[31;100H9[9;1H[?25h[?25l[31;100H10,1[10;1H[?25h[?25l[31;101H1[11;1H[?25h[?25l[31;101H2[12;1H[?25h[?25l[31;101H3[13;1H[?25h[?25l[31;101H5[15;1H[?25h[?25l[31;101H6[16;1H[?25h[?25l[31;101H7[17;1H[?25h[?25l[31;101H9[19;1H[?25h[?25l[31;100H20[20;1H[?25h[?25l[31;101H2[22;1H[?25h[?25l[31;101H3[23;1H[?25h[?25l[31;101H4[24;1H[?25h[?25l[31;101H5[25;1H[?25h[?25l[31;101H6[26;1H[?25h[?25l[31;101H5[25;1H[?25h[?25l[34m#* * * * * date >> /tmp/cron-test.txt[m[31;103H2[25;2H[?25h[?25l[31;101H6[26;2H[?25h[?25l[31;103H1[26;1H[?25h[?25l[34m#0 2 * * * echo "the time is 2 am " >> /tmp/daily-task.txt[m[31;103H2[26;2H[?25h[31;1H[K[26;1H[?25l[31;90H^[[26;1H[31;90H  [26;2H[31;100H26,1[10CAll[26;1H[?25h[?25l[31;90H:[26;1H[31;90H[K[31;1H:[?25hwq[?25l[?2004l[>4;m"crontab.dTEtPT/crontab" 26L, 987B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?25h[>4;m[?1049l[23;0;0tcrontab: installing new crontab
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -e
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;31r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[31;1H"/tmp/crontab.TlUsZu/crontab" 26L, 987B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[34m# Edit this file to introduce tasks to be run by cron.
+# [m[2;3H[K[3;1H[34m# Each task to run has to be defined through a single line[m[3;59H[K[4;1H[34m# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+
+#* * * * * date >> /tmp/cron-test.txt
+#0 2 * * * echo "the time is 2 am " >> /tmp/daily-task.txt[m
+[1m[34m~                                                                                                                    [28;1H~                                                                                                                    [29;1H~                                                                                                                    [30;1H~                                                                                                                    [m[31;100H1,1[11CAll[1;1H[?25h[?12$p[?25l[31;90H~@k[1;1H[31;90H   [2;1H[31;100H2[2;1H[?25h[?25l[31;90H~@k[2;1H[31;90H   [3;1H[31;100H3[3;1H[?25h[?25l[31;90H~@k[3;1H[31;90H   [4;1H[31;100H4[4;1H[?25h[?25l[31;90H~@k[4;1H[31;90H   [5;1H[31;100H5[5;1H[?25h[?25l[31;90H~@k[5;1H[31;90H   [6;1H[31;100H6[6;1H[?25h[?25l[31;100H7[7;1H[?25h[?25l[31;90H~@k[7;1H[31;90H   [8;1H[31;100H8[8;1H[?25h[?25l[31;100H9[9;1H[?25h[?25l[31;90H~@k[9;1H[31;90H   [10;1H[31;100H10,1[10;1H[?25h[?25l[31;90H~@k[10;1H[31;90H   [11;1H[31;101H1[11;1H[?25h[?25l[31;90H~@k[11;1H[31;90H   [12;1H[31;101H2[12;1H[?25h[?25l[31;90H~@k[12;1H[31;90H   [13;1H[31;101H3[13;1H[?25h[?25l[31;90H~@k[13;1H[31;90H   [14;1H[31;101H4[14;1H[?25h[?25l[31;90H~@k[14;1H[31;90H   [15;1H[31;101H5[15;1H[?25h[?25l[31;101H6[16;1H[?25h[?25l[31;90H~@k[16;1H[31;90H   [17;1H[31;101H7[17;1H[?25h[?25l[31;101H8[18;1H[?25h[?25l[31;90H~@k[18;1H[31;90H   [19;1H[31;101H9[19;1H[?25h[?25l[31;100H20[20;1H[?25h[?25l[31;90H~@k[20;1H[31;90H   [21;1H[31;101H1[21;1H[?25h[?25l[31;101H2[22;1H[?25h[?25l[31;90H~@k[22;1H[31;90H   [23;1H[31;101H3[23;1H[?25h[?25l[31;90H~@k[23;1H[31;90H   [24;1H[31;101H4,0-1[24;1H[?25h[?25l[31;101H5,1  [25;1H[?25h[?25l[31;90H~@k[25;1H[31;90H   [26;1H[31;101H6[26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [26;1H[?25h[?25l[31;90H~@k[26;1H[31;90H   [25;1H[31;101H5[25;1H[?25h[?25l[31;90Hd[25;1H[?25h[?25l[31;91Hd[25;1H[31;90H  [25;1H[25;30r[30;1H
+[1;31r[30;1H[1m[34m~                                                                                                                    [m[31;1H[K[31;100H25,1[10CAll[25;1H[?25h[?25l[31;90H~@k[25;1H[31;90H   [25;1H[?25h[?25l[31;90H~@k[25;1H[31;90H   [24;1H[31;101H4,0-1[24;1H[?25h[?25l[31;90H~@k[24;1H[31;90H   [25;1H[31;101H5,1  [25;1H[?25h[?25l[31;90Hd[25;1H[?25h[?25l[31;91Hd[25;1H[31;90H  [24;1H
+[1m[34m~                                                                                                                    [m[31;101H4,0-1[24;1H[?25h[?25l[31;90H^[[24;1H[31;90H  [24;1H[31;90H^[[24;1H[31;90H  [24;1H[?25h[?25l[31;90H:[24;1H[31;90H[K[31;1H:[?25hwq[?25l[?2004l[>4;m"crontab.TlUsZu/crontab" 24L, 890B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?25h[>4;m[?1049l[23;0;0tcrontab: installing new crontab
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ crontab -l
+[?2004l# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+
+[?2004h]0;ahmed@lab-vm: ~ahmed@lab-vm:~$ exo[Kit 
+[?2004lexit
+
+Script done on 2026-12-21 21:42:26+02:00 [COMMAND_EXIT_CODE="0"]
